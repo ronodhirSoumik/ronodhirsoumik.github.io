@@ -380,8 +380,8 @@ document.addEventListener('DOMContentLoaded', () => {
       icon: "fas fa-network-wired",
       tech: ["Python", "Flower FL", "PyTorch", "Distributed Systems"],
       links: [
-        { text: "AI Summit Presentation", url: "resources/files/FedAgent_Presentation[FlowerAISummit2026].mp4", icon: "fas fa-video" },
-        { text: "Upstream Flower", url: "https://github.com/flwrlabs/flower", icon: "fab fa-github" }
+        { text: "AI Summit Presentation", url: "resources/files/FedAgent_Presentation[FlowerAISummit2026].mp4", icon: "fas fa-video" }
+        // , { text: "Upstream Flower", url: "https://github.com/flwrlabs/flower", icon: "fab fa-github" }
       ]
     }
     //,
